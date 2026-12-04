@@ -1,0 +1,41 @@
+ticket_id,text,category
+validation-billing-001,My statement lists two identical charges,billing
+validation-billing-002,The amount deducted is more than the amount quoted,billing
+validation-billing-003,I need documentation of a transaction for tax purposes,billing
+validation-billing-004,The refund is still missing from my card,billing
+validation-billing-005,Our invoice lists the wrong tax jurisdiction,billing
+validation-billing-006,Can I settle the unpaid balance with a different card,billing
+validation-billing-007,A discount code was ignored during checkout,billing
+validation-billing-008,Why was a cancellation fee added to my invoice,billing
+validation-billing-009,The payment was declined on the checkout screen,billing
+validation-billing-010,Please correct the currency of the receipt,billing
+validation-technical-001,The app shuts down when I generate a report,technical
+validation-technical-002,An upload request returns a gateway error,technical
+validation-technical-003,The dashboard chart never finishes loading,technical
+validation-technical-004,The export contains unreadable characters,technical
+validation-technical-005,Clicking the search icon does nothing,technical
+validation-technical-006,Our webhook endpoint receives no events,technical
+validation-technical-007,The browser UI is unresponsive after the upgrade,technical
+validation-technical-008,Data import fails with a parsing exception,technical
+validation-technical-009,The program cannot establish a network connection,technical
+validation-technical-010,The installation package exits with an error,technical
+validation-account-001,I am unable to log in since changing my phone,account
+validation-account-002,Please replace the contact email on my user profile,account
+validation-account-003,The sign in verification code is not coming through,account
+validation-account-004,Can you give a colleague access to our workspace,account
+validation-account-005,I forgot the credentials for my personal profile,account
+validation-account-006,My password recovery message is no longer valid,account
+validation-account-007,Someone signed into my account from an unknown device,account
+validation-account-008,Please remove the old recovery phone number,account
+validation-account-009,My user role does not have the required permissions,account
+validation-account-010,I want to turn off all existing login sessions,account
+validation-service-001,Please discontinue my membership next month,service
+validation-service-002,Can I move to a different subscription tier,service
+validation-service-003,I need to book a new appointment with the technician,service
+validation-service-004,Please arrange a demo for our organization,service
+validation-service-005,What is covered by the extended warranty,service
+validation-service-006,I would like to know where my package is,service
+validation-service-007,Can a representative call me about my plan options,service
+validation-service-008,Our team would benefit from a product training session,service
+validation-service-009,Please extend the duration of our service agreement,service
+validation-service-010,I want to complain about the quality of support,service

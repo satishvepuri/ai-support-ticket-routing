@@ -1,0 +1,161 @@
+ticket_id,text,category
+train-billing-001,I was charged twice for my monthly subscription,billing
+train-billing-002,Please refund the duplicate payment on my credit card,billing
+train-billing-003,My invoice shows the wrong amount for this month,billing
+train-billing-004,The promotional discount was not applied to my bill,billing
+train-billing-005,I need a copy of the receipt for my purchase,billing
+train-billing-006,Why did my subscription price increase unexpectedly,billing
+train-billing-007,My debit card payment failed but money was deducted,billing
+train-billing-008,Can I change the payment method on my subscription,billing
+train-billing-009,The tax amount on my invoice looks incorrect,billing
+train-billing-010,I received a late fee even though I paid on time,billing
+train-billing-011,Please explain the extra fee on my statement,billing
+train-billing-012,I want to dispute a charge that I do not recognize,billing
+train-billing-013,The refund has not arrived in my bank account,billing
+train-billing-014,Can you send the invoice to our accounting department,billing
+train-billing-015,My billing address is incorrect on the receipt,billing
+train-billing-016,The checkout page declined my valid credit card,billing
+train-billing-017,I paid for the annual plan but was billed monthly,billing
+train-billing-018,Please remove the unauthorized transaction from my bill,billing
+train-billing-019,Our company needs a VAT invoice for reimbursement,billing
+train-billing-020,The coupon did not reduce the total at checkout,billing
+train-billing-021,How much money is outstanding on my balance,billing
+train-billing-022,I was billed after my free trial ended,billing
+train-billing-023,Please credit the overpayment to my next invoice,billing
+train-billing-024,The payment confirmation has the wrong currency,billing
+train-billing-025,I need to update the expiration date of my card,billing
+train-billing-026,I cannot download the payment receipt,billing
+train-billing-027,The bank shows a pending charge that never completed,billing
+train-billing-028,My account has a past due balance despite payment,billing
+train-billing-029,Can you split the invoice between two departments,billing
+train-billing-030,I was charged for an add on I never purchased,billing
+train-billing-031,The prepaid credits disappeared from my balance,billing
+train-billing-032,What is the status of my requested refund,billing
+train-billing-033,The renewal payment was taken before the due date,billing
+train-billing-034,I need a statement of all transactions this year,billing
+train-billing-035,The monthly fee is higher than the quoted amount,billing
+train-billing-036,Our purchase order number is missing from the invoice,billing
+train-billing-037,Can I pay the outstanding bill by bank transfer,billing
+train-billing-038,I need to correct the billing contact details,billing
+train-billing-039,The sales tax exemption was not reflected in my charge,billing
+train-billing-040,Please reverse the payment for an accidental purchase,billing
+train-technical-001,The application crashes every time I open the dashboard,technical
+train-technical-002,I keep getting a server error when uploading a file,technical
+train-technical-003,The website is stuck on a blank loading screen,technical
+train-technical-004,The mobile app freezes after the latest update,technical
+train-technical-005,The API returns a 500 error for valid requests,technical
+train-technical-006,My exported report contains corrupted data,technical
+train-technical-007,The search button does not return any results,technical
+train-technical-008,Notifications stopped working after installing the update,technical
+train-technical-009,The file download stops halfway through,technical
+train-technical-010,The browser displays an unexpected JavaScript exception,technical
+train-technical-011,The integration webhook is not delivering events,technical
+train-technical-012,The page takes more than a minute to load,technical
+train-technical-013,Images are missing from the product screen,technical
+train-technical-014,The desktop client will not install on Windows,technical
+train-technical-015,The synchronization process fails with a timeout,technical
+train-technical-016,The video player has no sound,technical
+train-technical-017,My saved edits disappear when I refresh the page,technical
+train-technical-018,The application is using excessive memory,technical
+train-technical-019,The API response does not match the documented schema,technical
+train-technical-020,I cannot connect the application to our database,technical
+train-technical-021,The report generation job gets stuck at ninety percent,technical
+train-technical-022,The software keeps restarting without warning,technical
+train-technical-023,The CSV import fails even with the correct format,technical
+train-technical-024,The interface buttons overlap on a small screen,technical
+train-technical-025,The email notification system sends duplicate messages,technical
+train-technical-026,The app cannot connect to the server over wifi,technical
+train-technical-027,The latest release broke the keyboard shortcuts,technical
+train-technical-028,Our integration receives an invalid JSON response,technical
+train-technical-029,The dashboard displays stale data after refreshing,technical
+train-technical-030,The attachment preview is completely blank,technical
+train-technical-031,The application returns a gateway timeout,technical
+train-technical-032,My device is compatible but the installer fails,technical
+train-technical-033,The website redirects in an endless loop,technical
+train-technical-034,The report filters do not update the chart,technical
+train-technical-035,The upload progress bar never moves,technical
+train-technical-036,The calendar synchronization is returning duplicate events,technical
+train-technical-037,The application runs slowly when opening large records,technical
+train-technical-038,The mobile screen becomes unresponsive when scrolling,technical
+train-technical-039,The export feature produces an empty spreadsheet,technical
+train-technical-040,Our API requests are suddenly being rate limited,technical
+train-account-001,I forgot my password and need to reset it,account
+train-account-002,Please help me recover access to my account,account
+train-account-003,I cannot sign in because my account is locked,account
+train-account-004,The verification code never arrives on my phone,account
+train-account-005,I need to change the email address on my profile,account
+train-account-006,How can I enable two factor authentication,account
+train-account-007,Please update the name associated with my account,account
+train-account-008,Someone else appears to have accessed my profile,account
+train-account-009,I want to remove an old device from my login sessions,account
+train-account-010,The password reset link has expired,account
+train-account-011,My authenticator app was lost when I changed phones,account
+train-account-012,I need to add a new user to our workspace,account
+train-account-013,Please remove administrator access from this employee,account
+train-account-014,I cannot verify my new email address,account
+train-account-015,My login credentials are rejected even though they are correct,account
+train-account-016,How do I change the phone number for my profile,account
+train-account-017,Please merge my two duplicate user accounts,account
+train-account-018,I need to recover my username,account
+train-account-019,The single sign on page rejects my identity,account
+train-account-020,My account was suspended and I need to restore access,account
+train-account-021,How can I view the active sessions on my profile,account
+train-account-022,Please help me set a stronger password,account
+train-account-023,I cannot access the workspace with my assigned role,account
+train-account-024,The invitation to join my team has expired,account
+train-account-025,I need to transfer ownership of our organization account,account
+train-account-026,My profile photo and display name need updating,account
+train-account-027,I want to delete my saved personal information,account
+train-account-028,Please unlock my account after too many login attempts,account
+train-account-029,I received a suspicious sign in notification,account
+train-account-030,My security questions need to be changed,account
+train-account-031,How do I revoke a former employee's account access,account
+train-account-032,The verification email was sent to my old address,account
+train-account-033,I need to sign out of all other devices,account
+train-account-034,Please help me recover my backup authentication codes,account
+train-account-035,My account has the wrong language preference,account
+train-account-036,I cannot activate the new user account,account
+train-account-037,How do I change my username without losing access,account
+train-account-038,I need to update my recovery email address,account
+train-account-039,My account permissions do not allow me to view the workspace,account
+train-account-040,I want to set up biometric login,account
+train-service-001,I would like to cancel my subscription at the end of this month,service
+train-service-002,How can I upgrade to the premium service plan,service
+train-service-003,Please pause my membership while I am traveling,service
+train-service-004,I want to schedule an onboarding session for my team,service
+train-service-005,Can you explain what features are included in the basic plan,service
+train-service-006,I need to reschedule my service appointment,service
+train-service-007,Please extend the trial period for our organization,service
+train-service-008,I would like to speak with a customer service representative,service
+train-service-009,How do I request a product demonstration,service
+train-service-010,Can I switch from the annual plan to a monthly plan,service
+train-service-011,I want to renew my service contract for another year,service
+train-service-012,Please tell me the expected delivery date for my order,service
+train-service-013,The technician did not show up for the appointment,service
+train-service-014,I need help choosing the right subscription tier,service
+train-service-015,Can you arrange a training session for our staff,service
+train-service-016,I would like to downgrade my membership to the starter plan,service
+train-service-017,Please stop the automatic renewal of my service,service
+train-service-018,How can I request a new feature for the product,service
+train-service-019,I am unhappy with the quality of customer service,service
+train-service-020,Can you tell me your support operating hours,service
+train-service-021,I want to return an item that I no longer need,service
+train-service-022,Please change the delivery address for my order,service
+train-service-023,What is included in your enterprise support package,service
+train-service-024,I want to reactivate my canceled membership,service
+train-service-025,Can you arrange a replacement for a damaged product,service
+train-service-026,I need to track the shipment of my order,service
+train-service-027,Please provide the terms of our service agreement,service
+train-service-028,How do I book a consultation with your specialist,service
+train-service-029,I want to add another seat to our service plan,service
+train-service-030,Can I suspend the service temporarily without losing my subscription,service
+train-service-031,I have a question about the warranty coverage,service
+train-service-032,Please escalate my complaint to a service manager,service
+train-service-033,I need to change the date of my upcoming installation,service
+train-service-034,Do you offer customer support in Spanish,service
+train-service-035,How can I request an extension of our service contract,service
+train-service-036,I would like to compare the available membership options,service
+train-service-037,Please confirm that my cancellation request was processed,service
+train-service-038,I need instructions for using the new product features,service
+train-service-039,Can I book a same day service appointment,service
+train-service-040,I want to request a callback from your support team,service

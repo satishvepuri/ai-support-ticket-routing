@@ -1,0 +1,61 @@
+ticket_id,text,category
+test-billing-001,There are two identical debits on my statement for one purchase,billing
+test-billing-002,I never got my money back after the refund was approved,billing
+test-billing-003,Can you email a tax receipt for last quarter,billing
+test-billing-004,The amount on my credit card is not what I agreed to pay,billing
+test-billing-005,The invoice says paid but our bank transfer was returned,billing
+test-billing-006,I see a charge from a merchant I do not recognize,billing
+test-billing-007,The renewal cost was supposed to include a discount,billing
+test-billing-008,Can you explain why a processing surcharge was added,billing
+test-billing-009,Our accounting team needs a corrected purchase invoice,billing
+test-billing-010,The balance was not reduced after my recent payment,billing
+test-billing-011,Please stop charging the card on file for a canceled plan,billing
+test-billing-012,The checkout accepted my order but the transaction failed,billing
+test-billing-013,I need a breakdown of fees for my last purchase,billing
+test-billing-014,Why did you collect money during the trial period,billing
+test-billing-015,Please correct my payment information before the next bill,billing
+test-technical-001,Opening the analytics view causes the entire program to close,technical
+test-technical-002,I get an HTTP 503 response whenever I submit a request,technical
+test-technical-003,The downloaded document is empty even though the report has data,technical
+test-technical-004,The app hangs when I try to attach a large PDF,technical
+test-technical-005,The website keeps showing the spinner instead of the content,technical
+test-technical-006,Push alerts stopped appearing on my tablet after the upgrade,technical
+test-technical-007,The data shown on screen is several hours out of date,technical
+test-technical-008,My integration cannot deserialize the response payload,technical
+test-technical-009,Clicking save does not persist any changes,technical
+test-technical-010,The application cannot reach the backend from our network,technical
+test-technical-011,The software setup exits unexpectedly with an error code,technical
+test-technical-012,The login page fails to render on Safari,technical
+test-technical-013,Pictures do not display in the product catalog,technical
+test-technical-014,The automated sync job runs twice instead of once,technical
+test-technical-015,I cannot use the checkout because the page is frozen,technical
+test-account-001,I lost access to the email I used to register,account
+test-account-002,My old phone has the authentication app and I cannot sign in,account
+test-account-003,I forgot my user ID and password,account
+test-account-004,Can you revoke access for a teammate who left the company,account
+test-account-005,The invitation link for my new colleague has stopped working,account
+test-account-006,I received a notice about a login I did not make,account
+test-account-007,Please rename the organization owner profile,account
+test-account-008,I need to change the mobile number used for security codes,account
+test-account-009,I am locked out after entering the wrong credentials,account
+test-account-010,How can I require two step verification for my team,account
+test-account-011,Please help me log out of a computer I no longer own,account
+test-account-012,My profile is associated with an outdated email address,account
+test-account-013,I need to reset the login for our billing administrator,account
+test-account-014,I cannot see the workspace because my role has changed,account
+test-account-015,I want to recover the authentication backup keys,account
+test-service-001,I no longer need the paid plan after this month,service
+test-service-002,Can we arrange an introductory product workshop for our staff,service
+test-service-003,My package has not arrived on the promised date,service
+test-service-004,I want to move our installation to next Tuesday,service
+test-service-005,What are the differences between the two membership tiers,service
+test-service-006,The technician canceled the visit and I need another booking,service
+test-service-007,Could you send a replacement for the broken item,service
+test-service-008,I need to find out whether this product is still under warranty,service
+test-service-009,Please put our subscription on hold for the summer,service
+test-service-010,I want to speak to a human about a poor support experience,service
+test-service-011,Can you add a new seat to our existing membership,service
+test-service-012,I would like an extension before the trial expires,service
+test-service-013,Please send details of the onboarding services you provide,service
+test-service-014,I want to change from premium to the standard package,service
+test-service-015,Can you confirm the termination date of my contract,service

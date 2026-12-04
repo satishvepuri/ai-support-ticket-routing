@@ -1,0 +1,147 @@
+{
+  "dataset": "Bundled hand-authored synthetic demo tickets",
+  "sklearn_version": "1.8.0",
+  "split_sizes": {
+    "train": 160,
+    "validation": 40,
+    "test": 60
+  },
+  "accuracy": 0.85,
+  "weighted_f1": 0.8494661252725769,
+  "macro_f1": 0.8494661252725769,
+  "classification_report": {
+    "account": {
+      "precision": 1.0,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.8461538461538461,
+      "support": 15.0
+    },
+    "billing": {
+      "precision": 0.7777777777777778,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.8484848484848485,
+      "support": 15.0
+    },
+    "service": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 15.0
+    },
+    "technical": {
+      "precision": 0.875,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9032258064516129,
+      "support": 15.0
+    },
+    "accuracy": 0.85,
+    "macro avg": {
+      "precision": 0.8631944444444444,
+      "recall": 0.8500000000000001,
+      "f1-score": 0.8494661252725769,
+      "support": 60.0
+    },
+    "weighted avg": {
+      "precision": 0.8631944444444444,
+      "recall": 0.85,
+      "f1-score": 0.8494661252725769,
+      "support": 60.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      11,
+      1,
+      2,
+      1
+    ],
+    [
+      0,
+      14,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      12,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      14
+    ]
+  ],
+  "labels": [
+    "account",
+    "billing",
+    "service",
+    "technical"
+  ],
+  "routing_threshold": 0.4,
+  "validation_threshold_trials": [
+    {
+      "threshold": 0.4,
+      "routed": 35,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.45,
+      "routed": 32,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.5,
+      "routed": 28,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.55,
+      "routed": 24,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "routed": 21,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.65,
+      "routed": 12,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.7,
+      "routed": 6,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.75,
+      "routed": 4,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.8,
+      "routed": 1,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.85,
+      "routed": 0,
+      "routed_accuracy": null
+    },
+    {
+      "threshold": 0.9,
+      "routed": 0,
+      "routed_accuracy": null
+    }
+  ],
+  "test_routing": {
+    "auto_routed": 46,
+    "manual_review": 14,
+    "coverage": 0.7666666666666667,
+    "routed_accuracy": 0.8913043478260869
+  }
+}
